@@ -3,7 +3,7 @@ import os
 import energycal
 from tqdm import tqdm
 
-leakagematrix = np.fromfile(os.path.join(os.path.dirname(__file__), 'leakagematrix.bin'), dtype=np.float32).reshape(64, 64)
+leakagematrix = np.fromfile(os.path.join(os.path.dirname(__file__), 'leakagematrix.bin'), dtype=np.float32).reshape(256, 256)
 
 def correctenergies(crystal1, crystal2, measuredenergy1, measuredenergy2):
     '''
